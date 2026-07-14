@@ -20,17 +20,16 @@ A deep learning pipeline that predicts employee attrition from HR data, built en
 - [Project Workflow](#-project-workflow)
 - [Model Architecture](#-model-architecture)
 - [Project Visualization](#-project-visualization)
-- [Training Configuration](#️-training-configuration)
+- [Training Configuration](#-training-configuration)
 - [Results](#-results)
 - [Key Insights](#-key-insights)
-- [Tech Stack](#️-tech-stack)
+- [Tech Stack](#-tech-stack)
 - [How to Run](#-how-to-run)
 - [Project Files](#-project-files)
 - [Future Work](#-future-work)
 - [License](#-license)
 
 ---
-
 
 ## 📌 Project Overview
 
@@ -81,10 +80,9 @@ Threshold Tuning
         │
         ▼
 Save Model & Inference
----
+```
 
 ---
-
 
 ## 🗂️ Project Workflow Summary
 
@@ -100,7 +98,6 @@ Save Model & Inference
 | 8 | Model Persistence & Inference | `state_dict` save/load, single-sample prediction |
 
 ---
-
 
 ## 🧠 Model Architecture
 
@@ -124,25 +121,21 @@ Linear(32 → 1)  →  raw logit (passed to BCEWithLogitsLoss)
 
 ---
 
+## 🖼️ Project Visualization
 
-#  Project Visualization
-
----
-## 🎯 Confusion Matrix
+### 🎯 Confusion Matrix
 
 ![Confusion Matrix](images/results/confusion_matrix.png)
 
----
+### 📈 ROC Curve
 
+![ROC Curve](images/results/roc_curve.png)
 
-## 🔧 Feature Engineering
+### 🔧 Feature Engineering
 
 ![Feature Engineering](images/feature_engineering/engineered_feature_analysis.png)
 
-
 ---
-
-
 
 ## ⚙️ Training Configuration
 
@@ -175,7 +168,6 @@ Training converged and triggered early stopping at **epoch 18**, with the best v
 | Best Epoch | **8** |
 
 ---
-
 
 ## 📊 Results
 
