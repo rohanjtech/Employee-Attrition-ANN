@@ -133,7 +133,7 @@ Linear(32 → 1)  →  raw logit (passed to BCEWithLogitsLoss)
 
 ### 🔧 Feature Engineering
 
-![Feature Engineering](images/feature_engineering/engineered_feature_analysis.png)
+![Feature Engineering](images/feature_engineering/feature_engineering_analysis.png)
 
 ---
 
@@ -241,7 +241,7 @@ model.eval()
 Employee-Attrition-ANN/
 │
 ├── dataset/
-│   └── WA_Fn-UseC_-HR-Employee-Attrition.csv
+│   └── employee_attrition.csv
 │
 ├── notebook/
 │   └── Employee_Attrition_ANN.ipynb
